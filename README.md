@@ -99,4 +99,4 @@ UI design inspired by modern agri-tech dashboards
 Built with ❤️ by Kartikey Tiwari
 
 📬 Contact
-For questions or collaboration, please reach out at [tiwarikartikey03@gmail.com] or open an issue on GitHub.
+For questions or collaboration, please reach out at tiwarikartikey03@gmail.com or open an issue on GitHub.
